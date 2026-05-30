@@ -1,8 +1,8 @@
 ### 💻 What I Do
 
-**Senior Backend Engineer** with **cloud infrastructure** experience, working primarily with **Java/Spring**. Currently expanding my full-stack capabilities.
+**Senior Backend Engineer** with **cloud infrastructure** experience, working primarily with **Java/Spring**. Currently expanding my capabilities with **TypeScript**.
 
-I build backend systems that solve real problems. From a banking fee aggregator to a WhatsApp bridge for medical appointment reminders, I aim to close the gap between business needs and technical implementation.
+In my spare time, I build backend systems that solve real problems with the goal of closing the gap between business needs and technical implementation.
 
 ### 🔧 What I've Built
 
@@ -17,7 +17,7 @@ I build backend systems that solve real problems. From a banking fee aggregator 
 
 ### 📡 Currently Exploring
 
-Deepening expertise in **cloud-native** architectures and modern frontend tooling. Working with **Go** for backend services, **React/TypeScript** for UIs, and streamlining deployment pipelines.
+Deepening expertise in **cloud-native** architectures and **AI tooling** for streamlining deployment pipelines.
 
 Always looking to blend hands-on engineering with the **soft skills** of leadership and client-facing roles.
 
